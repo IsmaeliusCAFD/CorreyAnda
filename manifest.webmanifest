@@ -1,0 +1,17 @@
+{
+  "name": "Corre y Anda · Intervalos",
+  "short_name": "Corre y Anda",
+  "description": "Entrenamiento por intervalos de correr y andar, con avisos sonoros también con la pantalla bloqueada.",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#e8452c",
+  "theme_color": "#e8452c",
+  "icons": [
+    { "src": "corre-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "corre-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" },
+    { "src": "corre.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#e8452c"/>
+  <text x="205" y="256" dy=".35em" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-weight="700" font-size="318" fill="#fff">C</text>
+  <circle cx="348" cy="338" r="87" fill="#2f62d6" stroke="#fff" stroke-width="13"/>
+  <text x="348" y="341" dy=".35em" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-weight="700" font-size="102" fill="#fff">A</text>
+</svg>
